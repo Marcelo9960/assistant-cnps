@@ -1,0 +1,34 @@
+# Environnements Python
+.venv/
+.venv_ancien/
+venv/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Base vectorielle générée localement
+vector_store/
+
+# Documents : ajoutés séparément après vérification
+data/
+
+# Fichiers temporaires et journaux
+.dist/
+build/
+dist/
+*.log
+*.tmp
+
+# Configuration locale
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
